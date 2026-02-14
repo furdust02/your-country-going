@@ -1,0 +1,11 @@
+# 游戏依赖
+requests>=2.31.0
+urllib3>=2.0.0
+python-dotenv>=1.0.0
+
+# Web服务
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# 前端依赖（用于npm安装）
+# React, Vite, TailwindCSS 等
